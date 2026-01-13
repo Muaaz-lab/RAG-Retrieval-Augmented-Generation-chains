@@ -1,0 +1,23 @@
+WWE RAG System Results
+==================================================
+
+Query: Who is Becky Lynch?
+----------------------------------------
+• Becky Lynch: 5-time WWE Women's Champion, known as The Man, from Ireland (score: 0.326)
+• Bayley: Longest reigning SmackDown Women's Champion, leader of Damage CTRL (score: 0.000)
+
+Query: Tell me about Rhea Ripley
+----------------------------------------
+• Rhea Ripley: Current WWE Women's Champion, 6 feet tall, from Australia, powerhouse wrestler (score: 0.305)
+• Bayley: Longest reigning SmackDown Women's Champion, leader of Damage CTRL (score: 0.000)
+
+Query: Who wins: Becky Lynch vs Rhea Ripley?
+----------------------------------------
+• Becky Lynch: 5-time WWE Women's Champion, known as The Man, from Ireland (score: 0.231)
+• Rhea Ripley: Current WWE Women's Champion, 6 feet tall, from Australia, powerhouse wrestler (score: 0.216)
+
+Query: Who are the top WWE women champions?
+----------------------------------------
+• Becky Lynch: 5-time WWE Women's Champion, known as The Man, from Ireland (score: 0.372)
+• Charlotte Flair: 14-time women's champion, considered one of the greatest (score: 0.205)
+
